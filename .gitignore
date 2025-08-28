@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtualenvs
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets / env
+.env
+.env.*
+
+
+
+
+
+
+
+
+#РАЗБИРАЕМСЯ
+#ЗАХОДИ В ЧАТ и смотри почему не выполянеться команда инит
+#возможно, пробуй наконец решить с этой дичью с папками
